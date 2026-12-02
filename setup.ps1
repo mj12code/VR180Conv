@@ -15,6 +15,13 @@ param(
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
+# pip fails with an OSError when a PATH entry is on a drive that cannot be read (for example a
+# locked BitLocker drive or a disconnected network drive), which breaks `python -m venv`.
+# Drop such entries for this session only.
+$env:PATH = (($env:PATH -split ";") | Where-Object {
+    $_ -and (Test-Path -LiteralPath $_ -ErrorAction SilentlyContinue)
+}) -join ";"
+
 # Pinned sources (keep in step with setup.sh).
 $MogeRepo = "https://github.com/microsoft/MoGe"
 $MogeCommit = "74fbce054ebed49800de42d0ad0e83495065719a"
