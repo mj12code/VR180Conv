@@ -1,0 +1,27 @@
+# torch / torchvision are installed separately with the CUDA wheel index (see README.md):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+transformers>=4.45
+opencv-python>=4.10
+numpy>=2.0
+scipy
+pillow>=10.0
+PyNvVideoCodec>=2.2
+av>=14
+gradio>=5.0
+# OpenGL rendering of the two eyes
+moderngl
+# BiRefNet (subject cut-out) remote code dependencies
+timm
+kornia
+einops
+# MoGe-3 (metric geometry) is installed from source, see README.md
+# (it also needs triton-windows and flex_gemm, which setup installs)
+filelock
+trimesh
+click
+tqdm
+# SAM 2 (steady video matte) is installed from source without dependencies, see README.md;
+# these are the dependencies it needs that torch does not bring
+hydra-core>=1.3.2
+iopath>=0.1.10
+pytest>=8.0

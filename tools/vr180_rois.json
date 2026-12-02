@@ -1,0 +1,3 @@
+{
+ "_doc": "Areas marked NG on fe4b210 (outputs/fe4b210/*_NG.jpg). photo_box_frac is x, y, w, h as fractions of the analysed photo; sbs_box is the marked box in the 4320x2160 side-by-side image."
+}
