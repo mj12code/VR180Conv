@@ -47,7 +47,7 @@ GUI は、ブラウザの言語が日本語のときは日本語、それ以外�
 - スクリプトは、`.venv` を作り、CUDA 版の torch と `requirements.txt` を入れ、MoGe-3・FlexGEMM・SAM 2 を固定したコミットからソースで入れ、モデルを `models/` に取得し、GPU と OpenGL を確認します。何度実行しても問題ありません。モデルの取得後は、インターネットに接続していなくても変換できます。
 - オプション: Windows は `-Python py`、`-TorchIndex https://download.pytorch.org/whl/cu126`、`-SkipModels`。Linux は `PYTHON=python3.12`、`TORCH_INDEX=...`、`--skip-models`。
 - torch は既定で CUDA 12.8（`cu128`）です。RTX 50 シリーズには cu128 以降が必要です。
-- pip が「moge 3.0.0 requires gradio …」のような依存の警告を出すことがありますが、問題ありません。MoGe は CUDA 版の torch を入れ替えないように、依存なしで入れています。
+- MoGe-3 と FlexGEMM を入れる途中で、`ERROR: pip's dependency resolver ... moge 3.0.0 requires flex-gemm / matplotlib / opencv-python-headless / pipeline / requests, which is not installed` や、`BuildBackendWarning`（「`project.license` as a TOML table is deprecated」など）が出ることがありますが、すべて無視して問題ありません。MoGe は CUDA 版の torch を入れ替えないように依存なしで入れていて、挙がるパッケージは MoGe 自身のアプリや学習でしか使いません。変換に必要なものは、次のステップで入れます。ビルドの警告は、上流のプロジェクト側のものです。最後に「Setup finished」と出れば成功です。
 - モデルだけを取り直すとき: `.\.venv\Scripts\python.exe -m tools.download_models`（Linux は `.venv/bin/python -m tools.download_models`）。
 </details>
 

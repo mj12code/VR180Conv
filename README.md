@@ -47,7 +47,7 @@ The GUI is shown in Japanese if your browser's language is Japanese, and in Engl
 - The script creates `.venv`, installs the CUDA build of torch and `requirements.txt`, installs MoGe-3, FlexGEMM and SAM 2 from pinned source commits, downloads the models into `models/`, and checks the GPU and OpenGL. It is safe to run again. After the models are downloaded, converting works offline.
 - Options: Windows `-Python py`, `-TorchIndex https://download.pytorch.org/whl/cu126`, `-SkipModels`; Linux `PYTHON=python3.12`, `TORCH_INDEX=...`, `--skip-models`.
 - torch defaults to CUDA 12.8 (`cu128`). RTX 50 series cards need cu128 or later.
-- pip may warn that "moge 3.0.0 requires gradio ..." is not installed. That is expected: MoGe is installed without its dependencies so that it does not replace the CUDA torch.
+- While MoGe-3 and FlexGEMM are installed you may see `ERROR: pip's dependency resolver ... moge 3.0.0 requires flex-gemm / matplotlib / opencv-python-headless / pipeline / requests, which is not installed`, and `BuildBackendWarning` messages (for example "`project.license` as a TOML table is deprecated"). You can ignore all of them. MoGe is installed without its dependencies so that it does not replace the CUDA torch, and the packages it lists are only used by MoGe's own app and training. What conversion needs is installed in the next steps. The build warnings come from the upstream projects. If the script ends with "Setup finished", it worked.
 - To fetch the models again: `.\.venv\Scripts\python.exe -m tools.download_models` (Linux: `.venv/bin/python -m tools.download_models`).
 </details>
 
