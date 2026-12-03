@@ -1,0 +1,164 @@
+{
+  "photo": "sample/sample.png",
+  "vr180": "outputs/sample_LR_180.jpg",
+  "input_size": [
+    1024,
+    1536
+  ],
+  "output_size": [
+    4320,
+    2160
+  ],
+  "deg_per_px": 0.08333333333333333,
+  "photo_fov_deg": [
+    33.3,
+    48.3
+  ],
+  "photo_head_distance_m": 0.906,
+  "photo_depth_range_m": [
+    0.7,
+    1.11
+  ],
+  "photo_nearest_m": 0.758,
+  "nearest_point_xy": [
+    540,
+    1513
+  ],
+  "subject_height_m": 0.814,
+  "approach_m": 0.158,
+  "near_m": 0.6,
+  "gain": 1.249,
+  "origin_deg": 7.49,
+  "head_distance_m": 0.776,
+  "head_lat_deg": 15.38,
+  "head_lon_deg": 0.38,
+  "throat_lat_deg": 0.0,
+  "face_box": [
+    448,
+    127,
+    294,
+    347
+  ],
+  "face_height_m": 0.169,
+  "face_forward_m": 0.75,
+  "face_life_deg": 12.9,
+  "face_photo_deg": 10.31,
+  "face_vr180_deg": 12.88,
+  "top_row": {
+    "mapped": 836,
+    "left": 837,
+    "right": 837
+  },
+  "bottom_row": {
+    "mapped": 1550,
+    "left": 1550,
+    "right": 1549
+  },
+  "rows": {
+    "eyes": {
+      "photo_row": 271,
+      "photo_px": 471,
+      "lat_deg": 10.77,
+      "vr180_row": 950,
+      "left": {
+        "lon_deg": [
+          -6.33,
+          12.75
+        ],
+        "seen_deg": 18.74,
+        "ratio": 1.0,
+        "ratio_error_pct": 0.0
+      },
+      "right": {
+        "lon_deg": [
+          -10.67,
+          8.67
+        ],
+        "seen_deg": 18.99,
+        "ratio": 1.0,
+        "ratio_error_pct": 0.0
+      },
+      "disparity_point": [
+        610,
+        271
+      ],
+      "disparity_px": 58,
+      "disparity_deg": 4.83,
+      "disparity_score": 0.981,
+      "predicted_disparity_deg": 4.86,
+      "distance_from_disparity_m": 0.746,
+      "placed_forward_m": 0.739,
+      "photo_ratio": 1.0
+    },
+    "chest": {
+      "photo_row": 900,
+      "photo_px": 667,
+      "lat_deg": -14.84,
+      "vr180_row": 1258,
+      "left": {
+        "lon_deg": [
+          -10.08,
+          18.0
+        ],
+        "seen_deg": 27.13,
+        "ratio": 1.448,
+        "ratio_error_pct": 2.3
+      },
+      "right": {
+        "lon_deg": [
+          -14.67,
+          14.17
+        ],
+        "seen_deg": 27.85,
+        "ratio": 1.467,
+        "ratio_error_pct": 3.6
+      },
+      "disparity_point": [
+        560,
+        900
+      ],
+      "disparity_px": 60,
+      "disparity_deg": 5.0,
+      "disparity_score": 0.802,
+      "predicted_disparity_deg": 5.01,
+      "distance_from_disparity_m": 0.721,
+      "placed_forward_m": 0.719,
+      "photo_ratio": 1.416
+    },
+    "waist": {
+      "photo_row": 1225,
+      "photo_px": 695,
+      "lat_deg": -27.95,
+      "vr180_row": 1415,
+      "left": {
+        "lon_deg": [
+          -10.92,
+          20.5
+        ],
+        "seen_deg": 27.67,
+        "ratio": 1.477,
+        "ratio_error_pct": 0.1
+      },
+      "right": {
+        "lon_deg": [
+          -15.33,
+          15.92
+        ],
+        "seen_deg": 27.53,
+        "ratio": 1.45,
+        "ratio_error_pct": -1.8
+      },
+      "disparity_point": [
+        600,
+        1225
+      ],
+      "disparity_px": 57,
+      "disparity_deg": 4.75,
+      "disparity_score": 0.893,
+      "predicted_disparity_deg": 4.74,
+      "distance_from_disparity_m": 0.759,
+      "placed_forward_m": 0.758,
+      "photo_ratio": 1.476
+    }
+  }
+}

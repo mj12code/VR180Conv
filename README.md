@@ -61,6 +61,8 @@ The GUI is shown in Japanese if your browser's language is Japanese, and in Engl
 6. Each eye gets a horizontal disparity that depends on depth, so the nose looks closer than the eyes.
 7. OpenGL renders both eyes as 180°x180° equirectangular images. At depth steps (face and hair, collar and neck, ...) the person is split into a near layer and a far layer. LaMa continues the far layer's color under the near edge, and ViTMatte gives the near layer a soft edge. Eyes, nose and lips are never split.
 
+Each step is shown with figures and the real numbers of the sample photo in [docs/en/VR180_capture_and_pipeline.md](docs/en/VR180_capture_and_pipeline.md), and the meaning of every parameter, with the checks on a sphere, in [docs/en/VR180_parameters.md](docs/en/VR180_parameters.md). Both documents also say how to remake the figures with `tools/make_pipeline_figures.py` and `tools/sample_report.py`.
+
 ## Using the GUI
 
 `run.bat` / `run.sh` (or `python app.py`) starts it. Drop in an image or a video. A video shows its first frame; press **Export video** for the whole clip. Results go to `outputs/` and can also be downloaded from the page.

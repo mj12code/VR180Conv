@@ -61,6 +61,8 @@ GUI は、ブラウザの言語が日本語のときは日本語、それ以外�
 6. 左右の目には、奥行きに応じた横方向の視差が付きます。鼻は目より近く見えます。
 7. OpenGL で左右の目を 180°x180° の正距円筒に描画します。奥行きが急に変わる境目（顔と髪、襟と首など）は、手前の面と奥の面の 2 枚に分けます。奥の面は LaMa が手前の縁の下まで色を延ばし、手前の面は ViTMatte で縁をぼかして重ねます。目・鼻・口は分けません。
 
+各手順は、サンプル写真の実際の数値と図で [docs/ja/VR180_capture_and_pipeline.md](docs/ja/VR180_capture_and_pipeline.md) に、各パラメータの意味と球に貼っての確認は [docs/ja/VR180_parameters.md](docs/ja/VR180_parameters.md) にまとめています。どちらにも、`tools/make_pipeline_figures.py` と `tools/sample_report.py` で図を作り直す方法があります。
+
 ## GUI の使い方
 
 `run.bat` / `run.sh`（または `python app.py`）で起動します。画像か動画を入れてください。動画は最初のフレームをプレビューし、「動画を書き出す」で全体を変換します。出力は `outputs/` に保存され、画面からもダウンロードできます。
